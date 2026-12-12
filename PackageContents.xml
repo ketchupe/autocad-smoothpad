@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage SchemaVersion="1.0" AppVersion="0.8.1.0" ProductCode="{2d865ab8-0a30-4cd8-9312-9c3a066d4f12}" UpgradeCode="{e4eec8ab-6ab2-49bb-ad05-245b57da0dcc}" Name="SmoothPan Adaptive" Description="Smooth two-finger pan and adaptive pinch zoom for AutoCAD 2027">
+  <CompanyDetails Name="SmoothPan" />
+  <Components Description="SmoothPan Adaptive for AutoCAD 2027">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" SeriesMin="R26.0" SeriesMax="R26.0" />
+    <ComponentEntry AppName="SmoothPanAdaptive2027" AppDescription="Smooth two-finger pan and adaptive pinch zoom" AppType=".Net" ModuleName="./Contents/Windows/SmoothPan.PanZoomAdaptive08.dll" PerDocument="False" LoadOnAutoCADStartup="True" />
+  </Components>
+</ApplicationPackage>
+
